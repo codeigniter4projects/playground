@@ -8,22 +8,22 @@
     "packages": [
         {
             "name": "codeigniter4/framework",
-            "version": "v4.7.4",
+            "version": "v4.7.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codeigniter4/framework.git",
-                "reference": "67ead895b7491703e5e5bc17436778806192008f"
+                "reference": "d88bbbd73165e5aec344cce79b7d6357e8c9b367"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codeigniter4/framework/zipball/67ead895b7491703e5e5bc17436778806192008f",
-                "reference": "67ead895b7491703e5e5bc17436778806192008f",
+                "url": "https://api.github.com/repos/codeigniter4/framework/zipball/d88bbbd73165e5aec344cce79b7d6357e8c9b367",
+                "reference": "d88bbbd73165e5aec344cce79b7d6357e8c9b367",
                 "shasum": ""
             },
             "require": {
                 "ext-intl": "*",
                 "ext-mbstring": "*",
-                "laminas/laminas-escaper": "^2.18",
+                "laminas/laminas-escaper": "~2.18.0",
                 "php": "^8.2",
                 "psr/log": "^3.0"
             },
@@ -31,7 +31,7 @@
                 "codeigniter/coding-standard": "^1.7",
                 "fakerphp/faker": "^1.24",
                 "friendsofphp/php-cs-fixer": "^3.47.1",
-                "kint-php/kint": "^6.1",
+                "kint-php/kint": "^6.1.1",
                 "mikey179/vfsstream": "^1.6.12",
                 "nexusphp/cs-config": "^3.6",
                 "phpunit/phpunit": "^10.5.16 || ^11.2",
@@ -81,7 +81,7 @@
                 "slack": "https://codeigniterchat.slack.com",
                 "source": "https://github.com/codeigniter4/CodeIgniter4"
             },
-            "time": "2026-07-07T09:23:35+00:00"
+            "time": "2026-12-06T18:50:01+00:00"
         },
         {
             "name": "laminas/laminas-escaper",
